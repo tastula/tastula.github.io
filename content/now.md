@@ -1,30 +1,21 @@
 ---
 title: "Now"
 menu: "main"
+weight: 10
 ---
 
-Here's a list of things that are going on now. Right as we speak! 🤠
+# Now
 
-- I'm working as a software specialist and scrum master at Mylab. We're
-  developing laboratory information systems for your blood tests.
+What's happening this autumn?
 
-- The university life is behind me as I moved from Hervanta to Tampere city
-  center. My home is finally starting to feel like a home.
+- Dance season finally begins! I've been competing with my friend for a few
+years. It's such a wholesome sport and great cardio with other health benefits
+(like balance and posture improvements). We've made some real progress with our
+8 different dances.
 
-- Still having lots of personal projects, both online and offline. Tackling
-  laziness is my first goal starting any day now.
+- Work keeps me busy. I develop and maintain mortgage banking systems. Sounds
+unsexy and boring, but it goes well with my previous experience with laboratory
+information systems.
 
-- Still listening to Paramore's [This Is Why][tiw]. Following
-  [Rollie][climatetown] and [Cody][smn] for the sweet sweet news while trying not
-  to get too depressed.
-
-I have experimented with Twitter and Mastodon a few times, but I feel like
-Status Cafe and its "current status API" are really neat. I can make something
-like this:
-
-{{< statuscafe >}}
-
-[now]: https://nownownow.com/about
-[smn]: https://www.youtube.com/@SMN
-[climatetown]: https://www.youtube.com/@ClimateTown
-[tiw]: https://open.spotify.com/album/6tG8sCK4htJOLjlWwb7gZB
+- There are still many other projects and hobbies I'd like to try – both online
+and offline. Tackling laziness is my first goal starting any day now.
