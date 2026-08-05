@@ -8,8 +8,8 @@ theme = 'hugo-bearblog'
 # Basic metadata configuration for your blog.
 title = 'Valtteri Tastula'
 author = "Valtteri Tastula"
-copyright = "Copyright © 2025"
-languageCode = "en-US"
+copyright = "Copyright © 2025–2026"
+locale = "en-US"
 
 # Generate a nice robots.txt for SEO
 enableRobotsTXT = true
